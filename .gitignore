@@ -20,3 +20,10 @@ coverage/
 # Operating system
 .DS_Store
 Thumbs.db
+
+# Video files
+*.mp4
+*.avi
+*.mkv
+*.mov
+*.webm
